@@ -1,0 +1,11 @@
+Return-Path: <bounce@bulk-sender.example.org>
+Authentication-Results: mx.studentmail.ac.uk; spf=fail smtp.mailfrom=bulk-sender.example.org; dkim=none; dmarc=fail header.from=hmrc-tax-refund.example.net
+From: HMRC Refunds <refund@hmrc-tax-refund.example.net>
+Reply-To: claims@mailbox.example.org
+To: student@studentmail.ac.uk
+Subject: URGENT: Tax refund of £412.50 - verify immediately
+Date: Tue, 15 Dec 2026 07:45:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+You are due a tax refund. Click here to verify your bank details.

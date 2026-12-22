@@ -1,0 +1,16 @@
+Return-Path: <sarah.jones@supplier-co.example.co.uk>
+Authentication-Results: mx.studentmail.ac.uk; spf=pass
+ smtp.mailfrom=supplier-co.example.co.uk; dkim=pass
+ header.d=supplier-co.example.co.uk; dmarc=pass
+ header.from=supplier-co.example.co.uk
+From: Sarah Jones <sarah.jones@supplier-co.example.co.uk>
+Reply-To: sarahjones.accounts@freemail.example.com
+To: accounts@studentmail.ac.uk
+Subject: Updated bank details for invoice INV-2291
+Date: Thu, 17 Dec 2026 15:20:00 +0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi, our bank details have changed. Please pay invoice INV-2291 to the new acc=
+ount below.

@@ -1,0 +1,26 @@
+Return-Path: <noreply@dhl-parcel-track.example.com>
+Authentication-Results: mx.studentmail.ac.uk; spf=softfail
+ smtp.mailfrom=dhl-parcel-track.example.com; dkim=none; dmarc=none
+From: DHL Express <noreply@dhl-parcel-track.example.com>
+To: student@studentmail.ac.uk
+Subject: Your parcel is on hold - action required
+Date: Wed, 16 Dec 2026 11:03:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2279270295462976810=="
+
+--===============2279270295462976810==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+We could not deliver your parcel. Open the attached form to rearrange deliver=
+y.
+
+--===============2279270295462976810==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="DHL_Delivery_Form.html"
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHk+ZmFrZSBsb2dpbiBmb3JtPC9ib2R5PjwvaHRtbD4=
+
+--===============2279270295462976810==--

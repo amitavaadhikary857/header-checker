@@ -1,0 +1,10 @@
+Return-Path: <news@northfield-college.ac.uk>
+Authentication-Results: mx.studentmail.ac.uk; spf=pass smtp.mailfrom=northfield-college.ac.uk; dkim=pass header.d=northfield-college.ac.uk; dmarc=pass header.from=northfield-college.ac.uk
+From: Northfield College News <news@northfield-college.ac.uk>
+To: student@studentmail.ac.uk
+Subject: December newsletter - library opening times
+Date: Mon, 14 Dec 2026 09:12:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi all, the library will close early on Friday 18 December.
